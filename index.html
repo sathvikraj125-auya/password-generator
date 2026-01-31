@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Password Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <meta name="description" content="Smart and secure password generator with strength analysis and premium UI">
+
+  <!-- Favicon (optional) -->
+  <link rel="icon" href="favicon.png">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="nav">
+  <span class="logo">🔐 SecurePass</span>
+  <span class="version">v1.0</span>
+</nav>
+
+<div class="box">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1 class="title">Secure Password Generator</h1>
+    <p class="subtitle">Create strong, safe, and random passwords instantly</p>
+    <div class="palette"></div>
+  </header>
+
+  <hr class="divider">
+
+  <!-- PASSWORD OUTPUT -->
+  <section class="outputSection">
+    <label>Password</label>
+    <input id="result" type="password" readonly aria-label="Generated password">
+
+    <div class="miniButtons">
+      <button onclick="togglePass()">Show / Hide</button>
+      <button onclick="copyPass()">Copy</button>
+    </div>
+
+    <small class="hint">Press Enter to generate again</small>
+  </section>
+
+  <hr class="divider">
+
+  <!-- SETTINGS -->
+  <section class="settings">
+
+    <div class="row">
+      <label>Password Length</label>
+      <input type="number" id="length" value="12" min="4" max="32">
+      <span class="tooltip" title="Choose between 4 and 32 characters">?</span>
+    </div>
+
+    <div class="row">
+      <label><input type="checkbox" id="upper" checked> Uppercase</label>
+    </div>
+
+    <div class="row">
+      <label><input type="checkbox" id="num" checked> Numbers</label>
+    </div>
+
+    <div class="row">
+      <label><input type="checkbox" id="sym"> Symbols</label>
+    </div>
+
+  </section>
+
+  <hr class="divider">
+
+  <!-- ANALYTICS -->
+  <section class="analytics">
+    <div id="strengthBar"></div>
+    <p id="strengthText"></p>
+    <p id="charCount"></p>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ACTION BUTTONS -->
+  <section class="actions">
+    <button onclick="generate()">Generate</button>
+    <button onclick="generate()">↻ Regenerate</button>
+    <button onclick="toggleTheme()">Theme</button>
+  </section>
+
+  <!-- TOAST MESSAGE -->
+  <p id="toast">Copied!</p>
+
+  <hr class="divider">
+
+  <!-- HISTORY -->
+  <section class="historySection">
+    <h3>History</h3>
+    <ul id="history"></ul>
+    <p class="emptyState">No passwords generated yet</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Made by Sathvik RAj 
+  </p>
+    <small>Build 1.0 • 2026</small>
+  </footer>
+
+</div>
+
+<!-- CONFETTI LIBRARY (optional future use) -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0"></script>
+
+<!-- JS -->
+<script src="app.js"></script>
+
+</body>
+</html>

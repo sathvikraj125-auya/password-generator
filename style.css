@@ -1,0 +1,137 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* RESET */
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+}
+
+/* CARD */
+.box {
+  background: #1e293b;
+  padding: 28px;
+  border-radius: 18px;
+  width: 340px;
+  text-align: center;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* TITLE */
+h1, h2 {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+/* SUB TEXT */
+.subtitle {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 12px;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #020617;
+  color: white;
+}
+
+/* INPUT FOCUS (NO MOTION) */
+input:focus {
+  border: 1px solid #3b82f6;
+}
+
+/* CHECKBOX LABELS */
+label {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+  margin-top: 6px;
+  color: #d1d5db;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* BUTTON HOVER (COLOR ONLY) */
+button:hover {
+  background: #2563eb;
+}
+
+/* STRENGTH TEXT */
+#strengthText {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* STRENGTH STATES */
+.weak {
+  color: #ef4444;
+}
+
+.medium {
+  color: #f59e0b;
+}
+
+.strong {
+  color: #22c55e;
+}
+
+/* CHARACTER COUNT */
+#charCount {
+  font-size: 13px;
+  color: #9ca3af;
+  margin-top: 4px;
+}
+
+/* HISTORY */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background: #020617;
+  padding: 6px 8px;
+  border-radius: 6px;
+  margin-top: 4px;
+  font-size: 13px;
+  color: #e5e7eb;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #9ca3af;
+}
